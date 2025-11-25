@@ -1,0 +1,9 @@
+public class TotalPayment{
+ public static void main(String[] args) {
+    double TotalPayment = 30000;
+    double money = 10000;
+    double exchange = money-TotalPayment;
+
+    System.out.print(exchange);
+ }
+}
